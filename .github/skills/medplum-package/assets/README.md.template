@@ -1,0 +1,19 @@
+# Medplum {{PACKAGE_TITLE}}
+
+{{DESCRIPTION}}
+
+## Installation
+
+```bash
+npm install @medplum/{{PACKAGE_NAME}}
+```
+
+## Usage
+
+```typescript
+import { } from '@medplum/{{PACKAGE_NAME}}';
+```
+
+## License
+
+[Apache 2.0](../../LICENSE.txt)
