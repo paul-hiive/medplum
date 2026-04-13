@@ -1,0 +1,560 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:vivos-sleep-intake-questionnaire",
+      "request": {
+        "method": "PUT",
+        "url": "Questionnaire?name=vivos-sleep-intake"
+      },
+      "resource": {
+        "resourceType": "Questionnaire",
+        "status": "active",
+        "name": "vivos-sleep-intake",
+        "title": "Vivos Sleep Apnea - Patient Intake Form",
+        "url": "https://hiivecare.com/Questionnaire/vivos-sleep-intake",
+        "item": [
+          {
+            "linkId": "demographics",
+            "text": "Patient Demographics",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "first-name",
+                "text": "First Name",
+                "type": "string",
+                "required": true
+              },
+              {
+                "linkId": "last-name",
+                "text": "Last Name",
+                "type": "string",
+                "required": true
+              },
+              {
+                "linkId": "dob",
+                "text": "Date of Birth",
+                "type": "date",
+                "required": true
+              },
+              {
+                "linkId": "gender",
+                "text": "Gender",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://hl7.org/fhir/administrative-gender",
+                      "code": "male",
+                      "display": "Male"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://hl7.org/fhir/administrative-gender",
+                      "code": "female",
+                      "display": "Female"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://hl7.org/fhir/administrative-gender",
+                      "code": "other",
+                      "display": "Other"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "ssn",
+                "text": "Social Security Number",
+                "type": "string"
+              },
+              {
+                "linkId": "marital-status",
+                "text": "Marital Status",
+                "type": "choice",
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+                      "code": "S",
+                      "display": "Single"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+                      "code": "M",
+                      "display": "Married"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+                      "code": "D",
+                      "display": "Divorced"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+                      "code": "W",
+                      "display": "Widowed"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "linkId": "contact-info",
+            "text": "Contact Information",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "phone",
+                "text": "Phone Number",
+                "type": "string",
+                "required": true
+              },
+              {
+                "linkId": "email",
+                "text": "Email Address",
+                "type": "string",
+                "required": true
+              },
+              {
+                "linkId": "street-address",
+                "text": "Street Address",
+                "type": "string"
+              },
+              {
+                "linkId": "city",
+                "text": "City",
+                "type": "string"
+              },
+              {
+                "linkId": "state",
+                "text": "State",
+                "type": "choice",
+                "answerValueSet": "http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state"
+              },
+              {
+                "linkId": "zip",
+                "text": "Zip Code",
+                "type": "string"
+              }
+            ]
+          },
+          {
+            "linkId": "emergency-contact",
+            "text": "Emergency Contact",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "emergency-name",
+                "text": "Contact Name",
+                "type": "string"
+              },
+              {
+                "linkId": "emergency-relationship",
+                "text": "Relationship",
+                "type": "string"
+              },
+              {
+                "linkId": "emergency-phone",
+                "text": "Phone Number",
+                "type": "string"
+              }
+            ]
+          },
+          {
+            "linkId": "insurance",
+            "text": "Insurance Information",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "insurance-carrier",
+                "text": "Insurance Carrier",
+                "type": "string",
+                "required": true
+              },
+              {
+                "linkId": "insurance-plan",
+                "text": "Plan Name",
+                "type": "string"
+              },
+              {
+                "linkId": "insurance-member-id",
+                "text": "Member ID / Policy Number",
+                "type": "string",
+                "required": true
+              },
+              {
+                "linkId": "insurance-group-number",
+                "text": "Group Number",
+                "type": "string"
+              },
+              {
+                "linkId": "relationship-to-subscriber",
+                "text": "Relationship to Subscriber",
+                "type": "choice",
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship",
+                      "code": "self",
+                      "display": "Self"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship",
+                      "code": "spouse",
+                      "display": "Spouse"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship",
+                      "code": "child",
+                      "display": "Child"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship",
+                      "code": "other",
+                      "display": "Other"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "subscriber-info",
+                "text": "Subscriber Information (if not self)",
+                "type": "group",
+                "enableBehavior": "all",
+                "enableWhen": [
+                  {
+                    "question": "relationship-to-subscriber",
+                    "operator": "!=",
+                    "answerCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship",
+                      "code": "self",
+                      "display": "Self"
+                    }
+                  }
+                ],
+                "item": [
+                  {
+                    "linkId": "subscriber-name",
+                    "text": "Subscriber Name",
+                    "type": "string"
+                  },
+                  {
+                    "linkId": "subscriber-dob",
+                    "text": "Subscriber Date of Birth",
+                    "type": "date"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "linkId": "medical-history",
+            "text": "Medical History",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "primary-physician",
+                "text": "Primary Care Physician",
+                "type": "string"
+              },
+              {
+                "linkId": "referring-physician",
+                "text": "Referring Physician",
+                "type": "string"
+              },
+              {
+                "linkId": "current-medications",
+                "text": "Current Medications (list all)",
+                "type": "text"
+              },
+              {
+                "linkId": "allergies",
+                "text": "Allergies",
+                "type": "text"
+              },
+              {
+                "linkId": "medical-conditions",
+                "text": "Do you have any of the following conditions?",
+                "type": "group",
+                "item": [
+                  {
+                    "linkId": "has-hypertension",
+                    "text": "High Blood Pressure / Hypertension",
+                    "type": "boolean"
+                  },
+                  {
+                    "linkId": "has-diabetes",
+                    "text": "Diabetes",
+                    "type": "boolean"
+                  },
+                  {
+                    "linkId": "has-heart-disease",
+                    "text": "Heart Disease",
+                    "type": "boolean"
+                  },
+                  {
+                    "linkId": "has-stroke",
+                    "text": "History of Stroke",
+                    "type": "boolean"
+                  },
+                  {
+                    "linkId": "has-depression",
+                    "text": "Depression or Anxiety",
+                    "type": "boolean"
+                  },
+                  {
+                    "linkId": "has-gerd",
+                    "text": "GERD / Acid Reflux",
+                    "type": "boolean"
+                  },
+                  {
+                    "linkId": "has-thyroid",
+                    "text": "Thyroid Disorder",
+                    "type": "boolean"
+                  },
+                  {
+                    "linkId": "has-tmj",
+                    "text": "TMJ / Jaw Problems",
+                    "type": "boolean"
+                  }
+                ]
+              },
+              {
+                "linkId": "prior-surgeries",
+                "text": "Prior Surgeries (include dates if known)",
+                "type": "text"
+              },
+              {
+                "linkId": "prior-sleep-study",
+                "text": "Have you had a prior sleep study?",
+                "type": "boolean"
+              },
+              {
+                "linkId": "prior-sleep-study-details",
+                "text": "Sleep Study Details",
+                "type": "group",
+                "enableWhen": [
+                  {
+                    "question": "prior-sleep-study",
+                    "operator": "=",
+                    "answerBoolean": true
+                  }
+                ],
+                "item": [
+                  {
+                    "linkId": "sleep-study-date",
+                    "text": "Approximate Date of Last Sleep Study",
+                    "type": "date"
+                  },
+                  {
+                    "linkId": "sleep-study-ahi",
+                    "text": "AHI Score (if known)",
+                    "type": "decimal"
+                  },
+                  {
+                    "linkId": "sleep-study-diagnosis",
+                    "text": "Diagnosis from Sleep Study",
+                    "type": "choice",
+                    "answerOption": [
+                      {
+                        "valueCoding": {
+                          "system": "http://snomed.info/sct",
+                          "code": "78275009",
+                          "display": "Obstructive sleep apnea"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "system": "http://snomed.info/sct",
+                          "code": "73430006",
+                          "display": "Central sleep apnea"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "system": "http://snomed.info/sct",
+                          "code": "230493001",
+                          "display": "Mixed sleep apnea"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "system": "http://snomed.info/sct",
+                          "code": "41975002",
+                          "display": "Upper airway resistance syndrome"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "linkId": "current-cpap",
+                "text": "Are you currently using a CPAP or other sleep device?",
+                "type": "boolean"
+              },
+              {
+                "linkId": "cpap-details",
+                "text": "CPAP Details",
+                "type": "group",
+                "enableWhen": [
+                  {
+                    "question": "current-cpap",
+                    "operator": "=",
+                    "answerBoolean": true
+                  }
+                ],
+                "item": [
+                  {
+                    "linkId": "cpap-type",
+                    "text": "Type of Device",
+                    "type": "choice",
+                    "answerOption": [
+                      {
+                        "valueCoding": {
+                          "system": "http://snomed.info/sct",
+                          "code": "47545007",
+                          "display": "CPAP"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "system": "http://snomed.info/sct",
+                          "code": "425523003",
+                          "display": "BiPAP"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "system": "http://snomed.info/sct",
+                          "code": "702172008",
+                          "display": "Oral Appliance"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "linkId": "cpap-compliance",
+                    "text": "How often do you use it?",
+                    "type": "choice",
+                    "answerOption": [
+                      {
+                        "valueCoding": {
+                          "code": "every-night",
+                          "display": "Every night"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "code": "most-nights",
+                          "display": "Most nights (4-6/week)"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "code": "some-nights",
+                          "display": "Some nights (1-3/week)"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "code": "rarely",
+                          "display": "Rarely or never"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "linkId": "cpap-issues",
+                    "text": "Issues with current device (select all that apply)",
+                    "type": "choice",
+                    "repeats": true,
+                    "answerOption": [
+                      {
+                        "valueCoding": {
+                          "code": "uncomfortable",
+                          "display": "Uncomfortable / poor fit"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "code": "dry-mouth",
+                          "display": "Dry mouth"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "code": "mask-leaks",
+                          "display": "Mask leaks"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "code": "claustrophobia",
+                          "display": "Claustrophobia"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "code": "noise",
+                          "display": "Noise disturbs partner"
+                        }
+                      },
+                      {
+                        "valueCoding": {
+                          "code": "travel",
+                          "display": "Difficult to travel with"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "linkId": "consent",
+            "text": "Consent & Acknowledgment",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "consent-text",
+                "text": "By signing below, I acknowledge that the information provided is accurate to the best of my knowledge. I consent to treatment and authorize the release of medical information to my insurance company for the purpose of claims processing and prior authorization.",
+                "type": "display"
+              },
+              {
+                "linkId": "consent-signature",
+                "text": "I agree to the above terms",
+                "type": "boolean",
+                "required": true
+              },
+              {
+                "linkId": "consent-date",
+                "text": "Date",
+                "type": "date",
+                "required": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

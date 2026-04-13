@@ -62,6 +62,7 @@ import { SetPasswordPage } from './SetPasswordPage';
 import { SignInPage } from './SignInPage';
 import { SmartSearchPage } from './SmartSearchPage';
 import { VerifyEmailPage } from './VerifyEmailPage';
+import { WoundCarePage } from './WoundCarePage';
 
 export function AppRoutes(): JSX.Element {
   return (
@@ -102,6 +103,7 @@ export function AppRoutes(): JSX.Element {
         </Route>
         <Route path="/lab/assays" element={<AssaysPage />} />
         <Route path="/lab/panels" element={<PanelsPage />} />
+        <Route path="/wound-care/:id" element={<WoundCarePage />} />
         <Route path="/:resourceType/new" element={<CreateResourcePage />}>
           <Route index element={<FormCreatePage />} />
           <Route path="form" element={<FormCreatePage />} />

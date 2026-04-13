@@ -1,0 +1,606 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:vivos-sleep-assessment",
+      "request": {
+        "method": "PUT",
+        "url": "Questionnaire?name=vivos-sleep-assessment"
+      },
+      "resource": {
+        "resourceType": "Questionnaire",
+        "status": "active",
+        "name": "vivos-sleep-assessment",
+        "title": "Sleep Apnea Screening - STOP-BANG Questionnaire",
+        "url": "https://hiivecare.com/Questionnaire/vivos-sleep-assessment",
+        "description": "The STOP-BANG questionnaire is a validated screening tool for obstructive sleep apnea. A score of 3 or more indicates high risk.",
+        "item": [
+          {
+            "linkId": "patient-info",
+            "text": "Patient Information",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "assessment-patient-name",
+                "text": "Patient Name",
+                "type": "string",
+                "required": true
+              },
+              {
+                "linkId": "assessment-date",
+                "text": "Assessment Date",
+                "type": "date",
+                "required": true
+              }
+            ]
+          },
+          {
+            "linkId": "stop-bang",
+            "text": "STOP-BANG Screening",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "snoring",
+                "text": "S - Snoring: Do you snore loudly (louder than talking or loud enough to be heard through closed doors)?",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "Y",
+                      "display": "Yes"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "N",
+                      "display": "No"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "tired",
+                "text": "T - Tired: Do you often feel tired, fatigued, or sleepy during the daytime?",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "Y",
+                      "display": "Yes"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "N",
+                      "display": "No"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "observed",
+                "text": "O - Observed: Has anyone observed you stop breathing during your sleep?",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "Y",
+                      "display": "Yes"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "N",
+                      "display": "No"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "pressure",
+                "text": "P - Pressure: Do you have or are you being treated for high blood pressure?",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "Y",
+                      "display": "Yes"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "N",
+                      "display": "No"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "bmi",
+                "text": "B - BMI: Is your BMI more than 35 kg/m\u00b2?",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "Y",
+                      "display": "Yes"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "N",
+                      "display": "No"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "age",
+                "text": "A - Age: Are you over 50 years old?",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "Y",
+                      "display": "Yes"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "N",
+                      "display": "No"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "neck",
+                "text": "N - Neck: Is your neck circumference greater than 40 cm (15.7 in)?",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "Y",
+                      "display": "Yes"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "N",
+                      "display": "No"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "gender-male",
+                "text": "G - Gender: Are you male?",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "Y",
+                      "display": "Yes"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+                      "code": "N",
+                      "display": "No"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "linkId": "epworth",
+            "text": "Epworth Sleepiness Scale",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "epworth-instructions",
+                "text": "How likely are you to doze off or fall asleep in the following situations? Use the scale: 0 = No chance, 1 = Slight chance, 2 = Moderate chance, 3 = High chance",
+                "type": "display"
+              },
+              {
+                "linkId": "sitting-reading",
+                "text": "Sitting and reading",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "code": "0",
+                      "display": "0 - No chance of dozing"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "1",
+                      "display": "1 - Slight chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "2",
+                      "display": "2 - Moderate chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "3",
+                      "display": "3 - High chance"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "watching-tv",
+                "text": "Watching TV",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "code": "0",
+                      "display": "0 - No chance of dozing"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "1",
+                      "display": "1 - Slight chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "2",
+                      "display": "2 - Moderate chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "3",
+                      "display": "3 - High chance"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "sitting-inactive-public",
+                "text": "Sitting inactive in a public place (e.g., meeting or theater)",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "code": "0",
+                      "display": "0 - No chance of dozing"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "1",
+                      "display": "1 - Slight chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "2",
+                      "display": "2 - Moderate chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "3",
+                      "display": "3 - High chance"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "passenger-car",
+                "text": "As a passenger in a car for an hour without a break",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "code": "0",
+                      "display": "0 - No chance of dozing"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "1",
+                      "display": "1 - Slight chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "2",
+                      "display": "2 - Moderate chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "3",
+                      "display": "3 - High chance"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "lying-down-afternoon",
+                "text": "Lying down to rest in the afternoon when circumstances permit",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "code": "0",
+                      "display": "0 - No chance of dozing"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "1",
+                      "display": "1 - Slight chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "2",
+                      "display": "2 - Moderate chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "3",
+                      "display": "3 - High chance"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "sitting-talking",
+                "text": "Sitting and talking to someone",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "code": "0",
+                      "display": "0 - No chance of dozing"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "1",
+                      "display": "1 - Slight chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "2",
+                      "display": "2 - Moderate chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "3",
+                      "display": "3 - High chance"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "sitting-quietly-after-lunch",
+                "text": "Sitting quietly after a lunch without alcohol",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "code": "0",
+                      "display": "0 - No chance of dozing"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "1",
+                      "display": "1 - Slight chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "2",
+                      "display": "2 - Moderate chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "3",
+                      "display": "3 - High chance"
+                    }
+                  }
+                ]
+              },
+              {
+                "linkId": "in-car-stopped",
+                "text": "In a car, while stopped for a few minutes in traffic",
+                "type": "choice",
+                "required": true,
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "code": "0",
+                      "display": "0 - No chance of dozing"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "1",
+                      "display": "1 - Slight chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "2",
+                      "display": "2 - Moderate chance"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "3",
+                      "display": "3 - High chance"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "linkId": "sleep-symptoms",
+            "text": "Sleep Symptoms",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "avg-sleep-hours",
+                "text": "On average, how many hours of sleep do you get per night?",
+                "type": "decimal"
+              },
+              {
+                "linkId": "time-to-fall-asleep",
+                "text": "How long does it typically take you to fall asleep (minutes)?",
+                "type": "integer"
+              },
+              {
+                "linkId": "wake-during-night",
+                "text": "How many times do you wake up during the night?",
+                "type": "integer"
+              },
+              {
+                "linkId": "morning-headaches",
+                "text": "Do you experience morning headaches?",
+                "type": "boolean"
+              },
+              {
+                "linkId": "dry-mouth-waking",
+                "text": "Do you wake up with a dry mouth?",
+                "type": "boolean"
+              },
+              {
+                "linkId": "gasping-choking",
+                "text": "Do you wake up gasping or choking?",
+                "type": "boolean"
+              },
+              {
+                "linkId": "teeth-grinding",
+                "text": "Do you grind your teeth at night (bruxism)?",
+                "type": "boolean"
+              },
+              {
+                "linkId": "jaw-pain",
+                "text": "Do you have jaw pain or clicking?",
+                "type": "boolean"
+              }
+            ]
+          },
+          {
+            "linkId": "treatment-goals",
+            "text": "Treatment Goals",
+            "type": "group",
+            "item": [
+              {
+                "linkId": "interested-in-vivos",
+                "text": "Are you interested in learning about non-surgical, non-CPAP treatment options?",
+                "type": "boolean"
+              },
+              {
+                "linkId": "treatment-goals-text",
+                "text": "What are your goals for treatment?",
+                "type": "text"
+              },
+              {
+                "linkId": "how-heard",
+                "text": "How did you hear about us?",
+                "type": "choice",
+                "answerOption": [
+                  {
+                    "valueCoding": {
+                      "code": "physician-referral",
+                      "display": "Physician Referral"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "dentist-referral",
+                      "display": "Dentist Referral"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "internet",
+                      "display": "Internet Search"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "social-media",
+                      "display": "Social Media"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "friend-family",
+                      "display": "Friend or Family"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "insurance",
+                      "display": "Insurance Company"
+                    }
+                  },
+                  {
+                    "valueCoding": {
+                      "code": "other",
+                      "display": "Other"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

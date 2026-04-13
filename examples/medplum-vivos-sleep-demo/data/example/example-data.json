@@ -1,0 +1,899 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:vivos-org",
+      "request": {
+        "method": "PUT",
+        "url": "Organization?name=Vivos%20Sleep%20Center"
+      },
+      "resource": {
+        "resourceType": "Organization",
+        "name": "Vivos Sleep Center",
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+                "code": "prov",
+                "display": "Healthcare Provider"
+              }
+            ]
+          }
+        ],
+        "telecom": [
+          { "system": "phone", "value": "+1 (888) 404-3177" },
+          { "system": "url", "value": "https://vivos.com" }
+        ],
+        "address": [
+          {
+            "line": ["7921 Southpark Plaza"],
+            "city": "Littleton",
+            "state": "CO",
+            "postalCode": "80120",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:dr-chen",
+      "request": {
+        "method": "PUT",
+        "url": "Practitioner?name=Chen"
+      },
+      "resource": {
+        "resourceType": "Practitioner",
+        "name": [
+          {
+            "prefix": ["Dr."],
+            "given": ["Sarah"],
+            "family": "Chen"
+          }
+        ],
+        "gender": "female",
+        "qualification": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360",
+                  "code": "DDS",
+                  "display": "Doctor of Dental Surgery"
+                }
+              ],
+              "text": "DDS - Vivos Certified Provider"
+            }
+          }
+        ],
+        "telecom": [
+          { "system": "email", "value": "dr.chen@vivossleep.example.com" },
+          { "system": "phone", "value": "+1 (555) 234-5678" }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:dr-chen-schedule",
+      "request": {
+        "method": "POST",
+        "url": "Schedule"
+      },
+      "resource": {
+        "resourceType": "Schedule",
+        "active": true,
+        "actor": [
+          { "reference": "urn:uuid:dr-chen", "display": "Dr. Sarah Chen" }
+        ],
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "73430006",
+                "display": "Sleep disorder assessment"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-martinez",
+      "request": {
+        "method": "PUT",
+        "url": "Patient?name=Martinez"
+      },
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "given": ["Robert"],
+            "family": "Martinez"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1971-06-15",
+        "telecom": [
+          { "system": "phone", "value": "+1 (555) 867-5309", "use": "mobile" },
+          { "system": "email", "value": "robert.martinez@email.example.com" }
+        ],
+        "address": [
+          {
+            "line": ["1247 Oak Street"],
+            "city": "Denver",
+            "state": "CO",
+            "postalCode": "80202",
+            "country": "US"
+          }
+        ],
+        "maritalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+              "code": "M",
+              "display": "Married"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-johnson",
+      "request": {
+        "method": "PUT",
+        "url": "Patient?name=Johnson&given=Linda"
+      },
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "given": ["Linda"],
+            "family": "Johnson"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1965-03-22",
+        "telecom": [
+          { "system": "phone", "value": "+1 (555) 432-1098", "use": "mobile" },
+          { "system": "email", "value": "linda.johnson@email.example.com" }
+        ],
+        "address": [
+          {
+            "line": ["892 Maple Ave, Apt 4B"],
+            "city": "Aurora",
+            "state": "CO",
+            "postalCode": "80012",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-thompson",
+      "request": {
+        "method": "PUT",
+        "url": "Patient?name=Thompson&given=James"
+      },
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "given": ["James"],
+            "family": "Thompson"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1958-11-08",
+        "telecom": [
+          { "system": "phone", "value": "+1 (555) 555-7890", "use": "home" },
+          { "system": "email", "value": "jthompson58@email.example.com" }
+        ],
+        "address": [
+          {
+            "line": ["3401 Willow Creek Rd"],
+            "city": "Lakewood",
+            "state": "CO",
+            "postalCode": "80228",
+            "country": "US"
+          }
+        ],
+        "maritalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+              "code": "M",
+              "display": "Married"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-young-emily",
+      "request": {
+        "method": "PUT",
+        "url": "Patient?name=Young&given=Emily"
+      },
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "given": ["Emily"],
+            "family": "Young"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2014-07-30",
+        "telecom": [
+          { "system": "phone", "value": "+1 (555) 321-6543", "use": "home" }
+        ],
+        "address": [
+          {
+            "line": ["567 Sunflower Lane"],
+            "city": "Boulder",
+            "state": "CO",
+            "postalCode": "80301",
+            "country": "US"
+          }
+        ],
+        "contact": [
+          {
+            "relationship": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+                    "code": "N",
+                    "display": "Next-of-Kin"
+                  }
+                ]
+              }
+            ],
+            "name": {
+              "given": ["Karen"],
+              "family": "Young"
+            },
+            "telecom": [
+              { "system": "phone", "value": "+1 (555) 321-6544" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Condition"
+      },
+      "resource": {
+        "resourceType": "Condition",
+        "subject": { "reference": "urn:uuid:patient-martinez" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "78275009",
+              "display": "Obstructive sleep apnea syndrome"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "severity": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "24484000",
+              "display": "Severe"
+            }
+          ]
+        },
+        "onsetDateTime": "2024-03-15",
+        "note": [
+          { "text": "Diagnosed via polysomnography. AHI = 38. Currently using CPAP but reports poor compliance." }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Condition"
+      },
+      "resource": {
+        "resourceType": "Condition",
+        "subject": { "reference": "urn:uuid:patient-martinez" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "38341003",
+              "display": "Hypertension"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": { "reference": "urn:uuid:patient-martinez" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "69689-2",
+              "display": "Apnea Hypopnea Index"
+            }
+          ],
+          "text": "AHI Score"
+        },
+        "valueQuantity": {
+          "value": 38,
+          "unit": "events/hour",
+          "system": "http://unitsofmeasure.org",
+          "code": "{events}/h"
+        },
+        "effectiveDateTime": "2024-03-15",
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ],
+            "text": "Severe OSA (AHI > 30)"
+          }
+        ],
+        "note": [
+          { "text": "Polysomnography sleep study. Severe obstructive sleep apnea. Recommend treatment evaluation." }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": { "reference": "urn:uuid:patient-martinez" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI)"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 31.2,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        },
+        "effectiveDateTime": "2024-03-15"
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": { "reference": "urn:uuid:patient-martinez" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "55758-7",
+              "display": "Epworth Sleepiness Scale"
+            }
+          ],
+          "text": "Epworth Sleepiness Scale Score"
+        },
+        "valueQuantity": {
+          "value": 16,
+          "unit": "score"
+        },
+        "effectiveDateTime": "2024-03-15",
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ],
+            "text": "Excessive daytime sleepiness (score > 10)"
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": { "reference": "urn:uuid:patient-martinez" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "STOP-BANG Score"
+            }
+          ],
+          "text": "STOP-BANG Screening Score"
+        },
+        "valueQuantity": {
+          "value": 6,
+          "unit": "score"
+        },
+        "effectiveDateTime": "2024-03-15",
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ],
+            "text": "High risk for OSA (score >= 3)"
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Condition"
+      },
+      "resource": {
+        "resourceType": "Condition",
+        "subject": { "reference": "urn:uuid:patient-johnson" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "78275009",
+              "display": "Obstructive sleep apnea syndrome"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "severity": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "6736007",
+              "display": "Moderate"
+            }
+          ]
+        },
+        "onsetDateTime": "2025-01-10",
+        "note": [
+          { "text": "Moderate OSA. AHI = 22. Patient is CPAP-intolerant, interested in Vivos oral appliance therapy." }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": { "reference": "urn:uuid:patient-johnson" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "69689-2",
+              "display": "Apnea Hypopnea Index"
+            }
+          ],
+          "text": "AHI Score"
+        },
+        "valueQuantity": {
+          "value": 22,
+          "unit": "events/hour",
+          "system": "http://unitsofmeasure.org",
+          "code": "{events}/h"
+        },
+        "effectiveDateTime": "2025-01-10"
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": { "reference": "urn:uuid:patient-johnson" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "55758-7",
+              "display": "Epworth Sleepiness Scale"
+            }
+          ],
+          "text": "Epworth Sleepiness Scale Score"
+        },
+        "valueQuantity": {
+          "value": 14,
+          "unit": "score"
+        },
+        "effectiveDateTime": "2025-01-10"
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Condition"
+      },
+      "resource": {
+        "resourceType": "Condition",
+        "subject": { "reference": "urn:uuid:patient-thompson" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "78275009",
+              "display": "Obstructive sleep apnea syndrome"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "severity": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "24484000",
+              "display": "Severe"
+            }
+          ]
+        },
+        "onsetDateTime": "2023-08-20",
+        "note": [
+          { "text": "Severe OSA with comorbid cardiovascular risk. AHI = 45. Currently on Vivos DNA appliance therapy month 4 of 12." }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": { "reference": "urn:uuid:patient-thompson" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "69689-2",
+              "display": "Apnea Hypopnea Index"
+            }
+          ],
+          "text": "AHI Score - Baseline"
+        },
+        "valueQuantity": {
+          "value": 45,
+          "unit": "events/hour",
+          "system": "http://unitsofmeasure.org",
+          "code": "{events}/h"
+        },
+        "effectiveDateTime": "2023-08-20",
+        "note": [
+          { "text": "Baseline polysomnography prior to Vivos treatment" }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": { "reference": "urn:uuid:patient-thompson" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "69689-2",
+              "display": "Apnea Hypopnea Index"
+            }
+          ],
+          "text": "AHI Score - 4 Month Follow-up"
+        },
+        "valueQuantity": {
+          "value": 18,
+          "unit": "events/hour",
+          "system": "http://unitsofmeasure.org",
+          "code": "{events}/h"
+        },
+        "effectiveDateTime": "2024-01-15",
+        "note": [
+          { "text": "4-month follow-up during Vivos DNA treatment. Significant improvement from baseline AHI of 45." }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Condition"
+      },
+      "resource": {
+        "resourceType": "Condition",
+        "subject": { "reference": "urn:uuid:patient-young-emily" },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "78275009",
+              "display": "Obstructive sleep apnea syndrome"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "severity": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "6736007",
+              "display": "Moderate"
+            }
+          ]
+        },
+        "onsetDateTime": "2025-09-01",
+        "note": [
+          { "text": "Pediatric moderate OSA. Candidate for Vivos DNA appliance to guide jaw growth and improve airway." }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Coverage"
+      },
+      "resource": {
+        "resourceType": "Coverage",
+        "status": "active",
+        "beneficiary": { "reference": "urn:uuid:patient-martinez" },
+        "payor": [{ "display": "Blue Cross Blue Shield of Colorado" }],
+        "subscriberId": "BCB-889012345",
+        "class": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+                  "code": "plan"
+                }
+              ]
+            },
+            "value": "PPO Gold"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+                  "code": "group"
+                }
+              ]
+            },
+            "value": "GRP-445566"
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Coverage"
+      },
+      "resource": {
+        "resourceType": "Coverage",
+        "status": "active",
+        "beneficiary": { "reference": "urn:uuid:patient-johnson" },
+        "payor": [{ "display": "Aetna" }],
+        "subscriberId": "AET-W7723344",
+        "class": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+                  "code": "plan"
+                }
+              ]
+            },
+            "value": "Open Access HMO"
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "Coverage"
+      },
+      "resource": {
+        "resourceType": "Coverage",
+        "status": "active",
+        "beneficiary": { "reference": "urn:uuid:patient-thompson" },
+        "payor": [{ "display": "UnitedHealthcare" }],
+        "subscriberId": "UHC-331122998",
+        "class": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+                  "code": "plan"
+                }
+              ]
+            },
+            "value": "Choice Plus PPO"
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "POST",
+        "url": "CarePlan"
+      },
+      "resource": {
+        "resourceType": "CarePlan",
+        "status": "active",
+        "intent": "plan",
+        "title": "Vivos DNA Appliance Treatment Plan",
+        "subject": { "reference": "urn:uuid:patient-thompson" },
+        "period": {
+          "start": "2023-09-01",
+          "end": "2024-09-01"
+        },
+        "description": "12-month Vivos DNA oral appliance therapy for severe OSA. Monthly adjustments and quarterly progress evaluations. Target: AHI < 5.",
+        "activity": [
+          {
+            "detail": {
+              "status": "completed",
+              "description": "Initial consultation and CBCT imaging"
+            }
+          },
+          {
+            "detail": {
+              "status": "completed",
+              "description": "Dental impressions and DNA appliance fabrication"
+            }
+          },
+          {
+            "detail": {
+              "status": "completed",
+              "description": "DNA appliance delivery and fitting"
+            }
+          },
+          {
+            "detail": {
+              "status": "in-progress",
+              "description": "Monthly appliance adjustments - Month 4 of 12"
+            }
+          },
+          {
+            "detail": {
+              "status": "scheduled",
+              "description": "6-month progress sleep study"
+            }
+          },
+          {
+            "detail": {
+              "status": "scheduled",
+              "description": "12-month completion sleep study"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
